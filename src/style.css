@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", system-ui, Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ANA KART */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 28px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 16px;
+    font-size: 26px;
+}
+
+.toggle-btn {
+    line-height: normal;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #fff;
+    padding: 14px 7px;
+
+}
+
+/* FORM */
+.expense-form input,
+.expense-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.expense-form button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.expense-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* TOPLAM */
+.total {
+    margin: 18px 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* LİSTE */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.expense-item button {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* DARK / LIGHT */
+.container.light {
+    padding: 10px;
+    background: #ffffff;
+}
+
+.container.light h1,
+.container.light .total,
+.container.light .expense-item {
+    padding: 10px;
+    color: #111;
+}
+
+.container.light .expense-item {
+    background: #e5e7eb;
+}
+
+/* KATEGORİ BAR */
+.category-bar {
+    margin-bottom: 8px;
+}
+
+.category-bar small {
+    color: #fff;
+}
+
+.bar {
+    height: 8px;
+    border-radius: 6px;
+    background: #22c55e;
+    margin-top: 4px;
+}
